@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight Mechanics Laboratory, University of Bologna</title>
+<meta name="description" content="Software and tools from the research of the Flight Mechanics Laboratory, University of Bologna, Forlì.">
+<link rel="icon" href="assets/logo_lab.svg">
+<meta name="theme-color" content="#133f72">
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  // the theme before the first paint: the one picked on this site, else the system's
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('fml-theme'); } catch (e) {}
+    if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-in">
+    <!-- the X of the logo, its two chevrons apart, so that they can meet when the page opens -->
+    <div class="mark" aria-hidden="true">
+      <img class="chev dark" src="assets/x-dark.png" alt="" width="239" height="371">
+      <img class="chev cyan" src="assets/x-cyan.png" alt="" width="239" height="371">
+    </div>
+    <div>
+      <h1>Flight Mechanics Laboratory</h1>
+      <p>University of Bologna, Department of Industrial Engineering, Forlì</p>
+    </div>
+    <button type="button" class="theme" id="theme"></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- one section per area of the laboratory (sizing, ...): copy the whole <section> to start a new one -->
+  <section class="area" aria-labelledby="sizing">
+  <div class="area-head">
+    <h2 id="sizing">Sizing</h2>
+    <p>Preliminary design of battery-powered rotorcraft with the models of our papers. They run in the browser, with nothing to install.</p>
+  </div>
+  <ul class="tools">
+    <li>
+      <a class="tool" href="https://fml-unibo.github.io/eHeliSizer/">
+        <div class="art">
+          <svg viewBox="0 0 240 120" aria-hidden="true">
+            <ellipse class="shadow" cx="114" cy="101" rx="50" ry="2.5"/>
+            <path class="hull" d="M62 62C64 50 80 38 100 38h10c4-5 25-6 31-1c4 3.3 7.5 7.5 10 13L194 53.1L203 35h6L206 54v4l-54 6c-2 6-6 10-12 10H74c-8 0-13-5-12-12z"/>
+            <circle class="disc" cx="203" cy="44.5" r="8"/>
+            <path class="glass" d="M67 60c3-10 16-17 33-17h6v17z"/>
+            <path class="detail" d="M112 43v27"/>
+            <path d="M90 74l-4 14M132 74l4 14M68 84c1 3 4 4 8 4h76M124 25v9"/>
+            <rect class="hull" x="118" y="21" width="12" height="4" rx="2"/>
+            <line class="spin-x" x1="46" y1="22.5" x2="202" y2="22.5"/>
+            <line class="spin" x1="203" y1="37" x2="203" y2="52"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>eHeliSizer</h3>
+          <p>Flight time, range and payload of a small battery-powered helicopter, or the lightest one for your mission.</p>
+          <span class="go">Open eHeliSizer</span>
+        </div>
+      </a>
+    </li>
+
+    <li>
+      <a class="tool" href="https://fml-unibo.github.io/eMultiSizer/">
+        <div class="art">
+          <svg viewBox="0 0 240 120" aria-hidden="true">
+            <circle class="disc" cx="154.6" cy="80" r="17"/>
+            <circle class="disc" cx="120" cy="100" r="17"/>
+            <circle class="disc" cx="85.4" cy="80" r="17"/>
+            <circle class="disc" cx="85.4" cy="40" r="17"/>
+            <circle class="disc" cx="120" cy="20" r="17"/>
+            <circle class="disc" cx="154.6" cy="40" r="17"/>
+            <path d="M131.3 66.5L154.6 80M120.0 73.0L120 100M108.7 66.5L85.4 80M108.7 53.5L85.4 40M120.0 47.0L120 20M131.3 53.5L154.6 40"/>
+            <circle class="hull" cx="120" cy="60" r="13"/>
+            <circle class="glass" cx="120" cy="60" r="5"/>
+            <circle class="motor" cx="154.6" cy="80" r="3"/>
+            <circle class="motor" cx="120" cy="100" r="3"/>
+            <circle class="motor" cx="85.4" cy="80" r="3"/>
+            <circle class="motor" cx="85.4" cy="40" r="3"/>
+            <circle class="motor" cx="120" cy="20" r="3"/>
+            <circle class="motor" cx="154.6" cy="40" r="3"/>
+            <g class="spin"><line x1="140.6" y1="75" x2="168.6" y2="85"/></g>
+            <g class="spin ccw"><line x1="106" y1="95" x2="134" y2="105"/></g>
+            <g class="spin"><line x1="71.4" y1="75" x2="99.4" y2="85"/></g>
+            <g class="spin ccw"><line x1="71.4" y1="35" x2="99.4" y2="45"/></g>
+            <g class="spin"><line x1="106" y1="15" x2="134" y2="25"/></g>
+            <g class="spin ccw"><line x1="140.6" y1="35" x2="168.6" y2="45"/></g>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>eMultiSizer</h3>
+          <p>Hover time and maximum payload of a battery-powered multirotor, and the battery that keeps it up longest.</p>
+          <span class="go">Open eMultiSizer</span>
+        </div>
+      </a>
+    </li>
+  </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Flight Mechanics Laboratory, University of Bologna, Department of Industrial Engineering, Forlì</span>
+    <a href="https://github.com/fml-unibo">fml-unibo on GitHub</a>
+  </div>
+</footer>
+</body>
+</html>
