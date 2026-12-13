@@ -1,8 +1,10 @@
-/* Laboratory page: the tokens of eHeliSizer and eMultiSizer (lab navy, lab blue, IBM Plex),
+/* Laboratory page: the tokens of eHeliSizer and eMultiSizer (lab navy, lab blue), set in IBM Plex Serif,
    so that the tools and this page read as one family. Themes: html[data-theme="light"|"dark"],
    set in <head> and switched by theme.js, as in the tools. */
-@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400 600; font-display: swap;
-  src: url("assets/fonts/ibm-plex-sans-latin.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Serif"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("assets/fonts/ibm-plex-serif-latin-400.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Serif"; font-style: normal; font-weight: 500; font-display: swap;
+  src: url("assets/fonts/ibm-plex-serif-latin-500.woff2") format("woff2"); }
 
 :root {
   --bg: #dde2e8; --panel: #eceff3;
@@ -14,9 +16,9 @@
   --sheet: #0f355f; --sheet-lit: #1b4f86; --draw: #dbe7f6; --rotor: #34b8f0;
   --r-ctl: 8px; --r-panel: 20px;
   --ease: cubic-bezier(.2, .7, .2, 1);
-  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
   color-scheme: light;
-  font-family: var(--sans); color: var(--ink); background: var(--bg); line-height: 1.5;
+  font-family: var(--serif); color: var(--ink); background: var(--bg); line-height: 1.5;
 }
 :root[data-theme="dark"] {
   --bg: #0e1115; --panel: #15191f;
@@ -80,7 +82,7 @@ a { color: var(--accent-ink); text-underline-offset: 2px; }
 @keyframes from-left { from { transform: translateX(-70%); opacity: 0; } }
 @keyframes from-right { from { transform: translateX(70%); opacity: 0; } }
 @keyframes glow { 0% { opacity: 0; transform: scale(.6); } 35% { opacity: 1; transform: scale(1.1); } 100% { opacity: .55; transform: scale(1); } }
-.hero h1 { margin: 0; font-size: clamp(30px, 4.8vw, 54px); font-weight: 600; line-height: 1.08; letter-spacing: -.025em; text-wrap: balance;
+.hero h1 { margin: 0; font-size: clamp(30px, 4.8vw, 54px); font-weight: 400; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance;
   animation: uncover 1.15s .65s cubic-bezier(.22, .8, .3, 1) both; }
 .hero p { margin: 12px 0 0; font-size: 18px; color: var(--band-ink-2); text-wrap: balance;
   animation: uncover 1.15s .8s cubic-bezier(.22, .8, .3, 1) both; }
@@ -97,7 +99,7 @@ a { color: var(--accent-ink); text-underline-offset: 2px; }
 .area + .area { margin-top: 72px; }
 .area-head { display: flex; align-items: baseline; gap: 8px 40px; flex-wrap: wrap; margin-bottom: 24px;
   padding-bottom: 16px; border-bottom: 1px solid var(--line-2); }
-.area-head h2 { margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -.02em; line-height: 1.1; }
+.area-head h2 { margin: 0; font-size: 32px; font-weight: 400; letter-spacing: -.005em; line-height: 1.1; }
 .area-head p { margin: 0; max-width: 60ch; color: var(--ink-2); }
 .tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px; }
 .tool {
@@ -131,7 +133,7 @@ a { color: var(--accent-ink); text-underline-offset: 2px; }
 .tool:hover .spin-x, .tool:focus-visible .spin-x { animation: blade .4s linear infinite; }
 
 .body { padding: 24px 28px 28px; display: flex; flex-direction: column; flex: 1; }
-.tool h3 { margin: 0; font-size: 28px; font-weight: 600; letter-spacing: -.015em; line-height: 1.15; }
+.tool h3 { margin: 0; font-size: 28px; font-weight: 400; letter-spacing: -.005em; line-height: 1.15; }
 .tool p { margin: 8px 0 24px; color: var(--ink-2); max-width: 46ch; }
 .go { margin-top: auto; align-self: flex-start; padding: 10px 18px; border-radius: var(--r-ctl);
   background: var(--accent); color: #fff; font-size: 15px; font-weight: 500; transition: background-color .2s var(--ease); }
