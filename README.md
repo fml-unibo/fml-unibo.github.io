@@ -13,4 +13,4 @@ sizing). The logo in the header of each tool opens it.
   between them in the header or the footer.
 
 The logo of the laboratory (`assets/logo_lab.svg`, and its two chevrons `assets/x-*.png`) is not free to reuse. The fonts in
-`assets/fonts` are IBM Plex Serif (SIL Open Font License 1.1, `assets/fonts/OFL.txt`).
+`assets/fonts` are IBM Plex Sans and Serif (SIL Open Font License 1.1, `assets/fonts/OFL.txt`).
