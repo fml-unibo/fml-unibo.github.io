@@ -103,7 +103,7 @@ a { color: var(--accent-ink); text-underline-offset: 2px; }
   padding-bottom: 16px; border-bottom: 1px solid var(--line-2); }
 .area-head h2 { margin: 0; font-size: 32px; font-weight: 400; letter-spacing: -.005em; line-height: 1.1; }
 .area-head p { margin: 0; max-width: 60ch; color: var(--ink-2); }
-.tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px; }
+.tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 24px; }
 .tool {
   display: flex; flex-direction: column; height: 100%; overflow: hidden; text-decoration: none; color: inherit;
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--r-panel);
