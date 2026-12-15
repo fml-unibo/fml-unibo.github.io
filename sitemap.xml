@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pages of the laboratory and of its public tools, for the search engines.
+     Add a tool here when its repository is made public. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://fml-unibo.github.io/</loc></url>
+  <url><loc>https://fml-unibo.github.io/eMultiSizer/</loc></url>
+  <url><loc>https://fml-unibo.github.io/eMultiSizer/validation.html</loc></url>
+  <url><loc>https://fml-unibo.github.io/eMultiSizer/cite.html</loc></url>
+</urlset>
