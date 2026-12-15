@@ -114,5 +114,14 @@
     <a href="https://github.com/fml-unibo">fml-unibo on GitHub</a>
   </div>
 </footer>
+<script>
+  // visit counter (GoatCounter: no cookies, no personal data), only on the published site
+  if (location.hostname === 'fml-unibo.github.io') {
+    var gc = document.createElement('script');
+    gc.async = true; gc.src = 'https://gc.zgo.at/count.js';
+    gc.dataset.goatcounter = 'https://fml-unibo.goatcounter.com/count';
+    document.head.appendChild(gc);
+  }
+</script>
 </body>
 </html>
